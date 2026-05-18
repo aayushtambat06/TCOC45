@@ -1,0 +1,17 @@
+
+logging_middleware/node_modules/
+
+
+notification_app_be/*.class
+
+# Logs
+*.log
+
+.env
+
+
+.vscode/
+
+
+.DS_Store
+Thumbs.db
